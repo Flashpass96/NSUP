@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="view x port" content="width=device-width, initial-scale=1.0" />
+    <title>NexaTech University</title>
+    <link rel="icon" href="/Images/Logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="/Css/variables.css">
+    <link rel="stylesheet" href="/Css/style.css">
+    <link rel="stylesheet" href="/Css/components.css">
+    <link rel="stylesheet" href="/Css/utilities.css">
+    <link rel="stylesheet" href="/Css/animations.css">
+    <link rel="stylesheet" href="/Css/home.css">
+    <link rel="stylesheet" href="/Css/responsive.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header id="header">
+      <div class="logo-container">
+        <img src="/Images/Logo.png" alt="NSUP" class="logo" />
+        <div class="text">
+          <h1>NSUP</h1>
+          <p>NexaTech University</p>
+        </div>
+      </div>
+
+      <ul class="navbar" id="navbar">
+        <li><a href="#home" id="homeLink">Home</a></li>
+        <li><a href="#about" id="aboutLink">About</a></li>
+        <li><a href="#faculties" id="facultiesLink">Faculties</a></li>
+        <li><a href="#admissions" id="admissionsLink">Admissions</a></li>
+        <li><a href="#contact" id="contactLink">Contact</a></li>
+        <li><a href="login.html" class="logbtn">Portal Login</a></li>
+      </ul>
+    </header>
+
+    <!-- HOME -->
+    <section class="home-section" id="home">
+      <div class="home-text">
+        <h1>
+          Excellence <br />
+          Through innovation
+        </h1>
+        <p>
+          NexaTech University is dedicated to <br />
+          building leaders, innovators and <br />
+          problem solvers for a better world.
+        </p>
+        <div class="buttons">
+          <button class="apply-btn" id="applyBtn">Apply Now</button>
+          <button class="portal-btn" id="portalBtn">Student Portal</button>
+        </div>
+      </div>
+
+      <div class="home-img">
+        <img src="/Images/student studying.jpg" alt="Students studying together" />
+      </div>
+
+      <!---STATISTICS CARDS-->
+      <div class="stat-card">
+        <!--Card 1-->
+        <div class="cards">
+          <i class="fa-solid fa-user-graduate"></i>
+          <h1 id="studentCount">12,000+</h1>
+          <p>Students</p>
+        </div>
+        <!--Card 2-->
+        <div class="cards">
+          <i class="fa-solid fa-building-columns"></i>
+          <h1 id="facultyCount">8</h1>
+          <p>Faculties</p>
+        </div>
+        <!--Card 3-->
+        <div class="cards">
+          <i class="fa-solid fa-school"></i>
+          <h1 id="departmentCount">35</h1>
+          <p>Departments</p>
+        </div>
+        <!--Card 4-->
+        <div class="cards">
+          <i class="fa-solid fa-briefcase"></i>
+          <h1 id="employmentCount">95%</h1>
+          <p>Employment</p>
+        </div>
+      </div>
+    </section>
+
+    <!--WHY CHOOSE NSUP-->
+    <section class="why-choose" id="about">
+      <div class="section-header">
+        <h2>Why Choose NSUP?</h2>
+        <p>
+          Empowering future innovators through quality education and technology.
+        </p>
+      </div>
+
+      <div class="features-container container">
+        <div class="feature-card reveal">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <h3>Quality education</h3>
+          <p>
+            Learn from experienced lecturers committed to academic excellence.
+          </p>
+        </div>
+
+        <div class="feature-card reveal">
+          <i class="fa-solid fa-laptop"></i>
+          <h3>Modern Facilities</h3>
+          <p>
+            Access smart classrooms, laboratories, and digital learning tools.
+          </p>
+        </div>
+
+        <div class="feature-card reveal">
+          <i class="fa-solid fa-rocket"></i>
+          <h3>Innovation Hub</h3>
+          <p>Encouraging creativity, research, and technological advancement.</p>
+        </div>
+        <div class="feature-card reveal">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <h3>Career Development</h3>
+          <p>preparing Students with skills needed for today's industries.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--FACULTY-->
+    <section class="faculty-sect" id="faculties">
+      <div class="section-header">
+        <h2>Explore Our Faculties</h2>
+        <p>
+          Discover our diverse academic faculties, designed to equip students
+          with the knowledge, skills, and practical experience needed to excel
+          in their chosen careers.
+        </p>
+      </div>
+
+      <div class="faculties-container container">
+        <div class="faculties-card reveal">
+          <i class="fa-solid fa-gear"></i>
+          <h3>Faculty of Engineering</h3>
+          <p>
+            Build innovative solutions through hands on learning, research and
+            modern engineering programs.
+          </p>
+          <small> 12 Departments </small>
+          <a href="#" class="learn-more">Learn More →</a>
+        </div>
+
+        <div class="faculties-card reveal">
+          <i class="fa-solid fa-laptop"></i>
+          <h3>Faculty of Computing</h3>
+          <p>
+            Develop future ready skills in software development, artificial
+            intelligence, cybersecurity, and data science.
+          </p>
+          <small> 8 Departments </small>
+          <a href="#" class="learn-more">Learn More →</a>
+        </div>
+
+        <div class="faculties-card reveal">
+          <i class="fa-solid fa-flask"></i>
+          <h3>Faculty of Sciences</h3>
+          <p>
+            Explore scientific discoveries through practical research in
+            mathematics, physics, chemistry, and biology.
+          </p>
+          <small> 10 Departments </small>
+          <a href="#" class="learn-more">Learn More →</a>
+        </div>
+
+        <div class="faculties-card reveal">
+          <i class="fa-solid fa-briefcase"></i>
+          <h3>Faculty of Business & Management</h3>
+          <p>
+            Gain the leadership, entrepreneurship, and management skills needed
+            to thrive in today's business world.
+          </p>
+          <small> 6 Departments </small>
+          <a href="#" class="learn-more">Learn More →</a>
+        </div>
+
+        <div class="faculties-card reveal">
+          <i class="fa-solid fa-seedling"></i>
+          <h3>Faculty of Agriculture</h3>
+          <p>
+            Drive sustainable agriculture with modern farming techniques,
+            research, and agricultural innovation.
+          </p>
+          <small> 7 Departments </small>
+          <a href="#" class="learn-more">Learn More →</a>
+        </div>
+
+        <div class="faculties-card reveal">
+          <i class="fa-solid fa-book-open"></i>
+          <h3>Faculty of Education</h3>
+          <p>
+            Prepare to inspire future generations through quality teaching,
+            educational research, and professional development.
+          </p>
+          <small> 5 Departments </small>
+          <a href="#" class="learn-more">Learn More →</a>
+        </div>
+      </div>
+    </section>
+
+     <!--announcement-->
+    <section class="annou-section" id="admissions">
+      <div class="section-header">
+        <h2>Latest News & Announcements</h2>
+        <p>
+          Stay informed with the latest updates, academic events, and important
+          notices from NexaTech University.
+        </p>
+      </div>
+
+      <div class="annouce-container container">
+        <div class="annouce-card reveal">
+          <i class="fa-solid fa-newspaper"></i>
+          <h3>Admission Now Open</h3>
+          <p>
+            Applications are now open for qualified candidates seeking admission
+            into various undergraduate programmes.
+          </p>
+          <small>June 10, 2026</small>
+          <a href="#" class="learn-more">Read More →</a>
+        </div>
+
+        <div class="annouce-card reveal">
+          <i class="fa-solid fa-bullhorn"></i>
+          <h3>Course Registration Deadline</h3>
+          <p>
+            Course registration has been extended. Students are advised to
+            complete registration before the new deadline.
+          </p>
+          <small>June 15, 2026 </small>
+          <a href="#" class="learn-more">Read More →</a>
+        </div>
+
+        <div class="annouce-card reveal">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <h3>Convocation Ceremony</h3>
+          <p>
+            Join us as we celebrate the achievements of our graduating students
+            during the annual convocation ceremony.
+          </p>
+          <small>August 2, 2026 </small>
+          <a href="#" class="learn-more">Read More →</a>
+        </div>
+
+        <div class="annouce-card reveal">
+          <i class="fa-solid fa-trophy"></i>
+          <h3>Innovation Challenge</h3>
+          <p>
+            Participate in the NUSP Innovation Challenge and showcase creative
+            solutions to real-world problems.
+          </p>
+          <small>August 18, 2026 </small>
+          <a href="#" class="learn-more">Read More →</a>
+        </div>
+      </div>
+    </section>
+
+       <!--testimonial-->
+    <section class="testimonial-section" id="testimonials">
+      <div class="section-header">
+        <h2>What Our Students <span>Say</span></h2>
+        <p>
+          Hear from students who are thriving at NexaTech University through
+          innovation, collaboration, and academic excellence.
+        </p>
+      </div>
+
+      <div class="testimonial-container .container">
+
+        <div class="testimonial-card reveal">
+          <div class="testi">
+            <div class="testimonial-img">
+              <img src="/Images/test-img1.jpg" alt="" />
+            </div>
+            <div class="testi-content">
+              <h3>Adian Philip</h3>
+              <p>Computer science</p>
+            </div>
+          </div>
+          <p class="testi-paragraph">
+            The practical learning experience and innovation environment
+            Prepared me for real world software development.
+          </p>
+
+          <div class="star">
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testi">
+            <div class="testimonial-img">
+              <img src="/Images/test-img2.jpg" alt="" />
+            </div>
+            <div class="testi-content">
+              <h3>Adaeze Nwosu</h3>
+              <p>Mechanical Engineering</p>
+            </div>
+          </div>
+          <p class="testi-paragraph">
+            NUSP encouraged me to think creatively and solve engineering challenges with confidence.
+          </p>
+
+          <div class="star">
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testi">
+            <div class="testimonial-img">
+              <img src="/Images/test-image3.jpg" alt="" />
+            </div>
+            <div class="testi-content">
+              <h3>Samuel Ibrahim</h3>
+              <p>Business Administration<p>
+            </div>
+          </div>
+          <p class="testi-paragraph">
+            The supportive lecturers and modern facilities made my learning experience truly exceptional.
+          </p>
+          <div class="star">
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= CTA SECTION ================= -->
+<section class="cta-section" id="cta">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Ready to Shape Your Future?</h2>
+
+            <p>
+                Join a community of innovators, leaders, and problem solvers at
+                <strong>NexaTech University</strong>. Begin your journey toward
+                academic excellence and a successful career today.
+            </p>
+
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-primary">Apply Now</a>
+                <a href="#" class="btn btn-secondary">Student Portal</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- <button id="scrollTopBtn">
+    ↑
+</button> -->
+
+ <!-- ================= FOOTER ================= -->
+
+<footer class="footer"  id="contact">
+
+    <div class="container footer-container">
+
+        <!-- Logo & About -->
+        <div class="footer-column">
+            <img src="/Images/Logo.png" alt="NUSP Logo" class="footer-logo">
+
+            <p>
+                NexaTech University is committed to empowering future innovators
+                through quality education, research, and technology.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Faculties</a></li>
+                <li><a href="#">Admissions</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Resources -->
+        <div class="footer-column">
+
+            <h3>Resources</h3>
+
+            <ul>
+                <li><a href="#">Student Portal</a></li>
+                <li><a href="#">Apply Now</a></li>
+                <li><a href="#">Academic Calendar</a></li>
+                <li><a href="#">University Library</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column">
+
+            <h3>Contact</h3>
+
+            <p>📍 Innovation Road, Enugu, Nigeria</p>
+
+            <p>📞 +234 800 000 0000</p>
+
+            <p>✉️ info@nusp.edu.ng</p>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 NexaTech University. All Rights Reserved.</p>
+
+        <div class="footer-links">
+
+            <a href="#">Privacy Policy</a>
+
+            <a href="#">Terms of Service</a>
+
+            <a href="#">Cookies</a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    <script src="/Js/app.js"></script>
+    <script src="/Js/courses.js"></script>
+    <script src="/Js/dashboard.js"></script>
+  </body>
+</html>
