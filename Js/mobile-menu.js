@@ -1,23 +1,28 @@
 const menuToggle = document.getElementById("menuToggle");
-const navBar = document.getElementById("navbar");
+const navbar = document.getElementById("navbar");
 
 menuToggle.addEventListener("click", () => {
-  navBar.classList.toggle("active");
+  navbar.classList.toggle("active");
 
   const icon = menuToggle.querySelector("i");
-  if(navBar.classList.contains("active")){
+
+  if(navbar.classList.contains("active")){
+
     icon.classList.remove("fa-bars");
     icon.classList.add("fa-xmark");
+
   }else {
-    icon.classList.remove("fa-xmarks");
+
+    icon.classList.remove("fa-xmark");
     icon.classList.add("fa-bars");
+
   }
 });
 
-const navItems = document.getElementById("navbar a");
+const navItems = document.querySelectorAll(".navbar a");
 
 navItems.forEach(link => {
-  link.addEventListener("click", () => {
-    navItems.classList.remove("active")
+  link.addEventListener("click", ()=>{
+    navbar.classList.remove("active");
   });
 });
