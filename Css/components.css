@@ -250,6 +250,42 @@ header.sticky {
 }
 
 .footer-links a:hover {
-
     color: white;
+}
+
+#scrollTopBtn {
+   position: fixed;
+   bottom: 30px;
+   right: 30px;
+   width: 50px;
+   height: 50px;
+   border: none;
+   border-radius: 50%;
+   background: var(--primary-color);
+   color: white;
+   font-size: 18px;
+   cursor: pointer;
+   display: flex;
+   justify-content: center;
+   align-content: center;
+   box-shadow: 0 8px 20px rgba(37,99,235,0.08);
+   transition: .3s ease;
+   z-index: 999;
+   opacity: 0;
+   visibility: hidden;
+  
+}
+
+#scrollTopBtn.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+#scrollTopBtn:hover {
+  transform: translateY(-5px);
+  background: #1d4ed8;
+}
+
+.fa-arrow-up {
+  align-self: center;
 }

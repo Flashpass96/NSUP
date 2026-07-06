@@ -60,29 +60,29 @@
       </div>
 
       <!---STATISTICS CARDS-->
-      <div class="stat-card">
+      <div class="stat-card" id="statistics">
         <!--Card 1-->
         <div class="cards">
           <i class="fa-solid fa-user-graduate"></i>
-          <h1 id="studentCount">12,000+</h1>
+          <h1 id="studentCount" data-target="12000">0</h1>
           <p>Students</p>
         </div>
         <!--Card 2-->
         <div class="cards">
           <i class="fa-solid fa-building-columns"></i>
-          <h1 id="facultyCount">8</h1>
+          <h1 id="facultyCount" data-target="8">0</h1>
           <p>Faculties</p>
         </div>
         <!--Card 3-->
         <div class="cards">
           <i class="fa-solid fa-school"></i>
-          <h1 id="departmentCount">35</h1>
+          <h1 id="departmentCount" data-target="35">0</h1>
           <p>Departments</p>
         </div>
         <!--Card 4-->
         <div class="cards">
           <i class="fa-solid fa-briefcase"></i>
-          <h1 id="employmentCount">95%</h1>
+          <h1 id="employmentCount" data-target="95">0</h1>
           <p>Employment</p>
         </div>
       </div>
@@ -368,9 +368,9 @@
     </div>
 </section>
 
-<!-- <button id="scrollTopBtn">
-    ↑
-</button> -->
+<button id="scrollTopBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
 
  <!-- ================= FOOTER ================= -->
 
@@ -447,7 +447,11 @@
 
     <div class="footer-bottom">
 
-        <p>© 2026 NexaTech University. All Rights Reserved.</p>
+        <p>
+          <span class="nowrap">copyright &copy; <time id="year"></time></span>
+          <span class="nowrap">NexaTech University</span>
+        </p>
+
 
         <div class="footer-links">
 
@@ -465,6 +469,6 @@
 
     <script src="/Js/app.js"></script>
     <script src="/Js/navbar.js"></script>
-    <script src="/Js/active-nav.js"></script>
+    <script src="/Js/counter.js"></script>
   </body>
 </html>
