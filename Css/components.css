@@ -22,6 +22,13 @@ header.sticky {
   transition: .3s ease;
 }
 
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  color: var(--main-text);
+  cursor: pointer;
+}
+
 .logo-container {
   display: flex;
   align-items: center;
