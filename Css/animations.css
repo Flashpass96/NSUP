@@ -1,16 +1,10 @@
-.reveal{
-    animation: reveal none;
-    animation-timeline: view();
-    animation-range: entry 0% cover 30%;
+.reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.8s ease;
 }
 
-@keyframes reveal {
-  from {
-    opacity: 0;
-    transform: translateY(100px) scale(0.9);
-  }
-  to {
+.reveal.active {
     opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+    transform: translateY(0);
 }

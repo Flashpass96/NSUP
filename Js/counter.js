@@ -49,7 +49,7 @@ function startCounter(){
   });
 }
 
-const observer = new IntersectionObserver((entries)=> {
+const counterObserver = new IntersectionObserver((entries)=> {
 
     entries.forEach(entry=> {
 
@@ -65,7 +65,7 @@ const observer = new IntersectionObserver((entries)=> {
     threshold:0.5
 });
 
-observer.observe(statsSection);
+counterObserver.observe(statsSection);
 
 const year = document.getElementById("year");
 const thisyear = new Date().getFullYear();
