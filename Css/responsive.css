@@ -72,7 +72,7 @@
 
 /* Tablets (768px and below) */
 
-@media (max-width:768px) {
+@media (max-width: 768px) {
 
     header {
         padding: 20px;
