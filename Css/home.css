@@ -162,7 +162,7 @@
 .faculties-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 30px;
 }
 
 .faculties-card {
@@ -223,7 +223,7 @@ small {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   justify-content: center;
-  gap: 30px;
+  gap: 25px;
   margin-top: 50px;
 }
 
