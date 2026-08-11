@@ -121,7 +121,8 @@ max-width: 900px;
   transform: translateY(-2px);
 }
 
-.admission-requirement {
+.admission-requirement,
+.application-process {
   background: #ffffff;
   padding: 80px 10%;
 }
@@ -139,7 +140,7 @@ max-width: 900px;
 .requirement-content p {
   font-size: 1.1rem;
   color: var(--secondary-text);
-  margin-bottom: 40px;
+  margin-bottom: 80px;
 }
 
 .requirement-container {
@@ -175,4 +176,88 @@ max-width: 900px;
 .requirement-card p {
   color: var(--secondary-text);
   line-height: 1.7;
+}
+
+         /* ADMISSION PROCESS */
+.process-card {
+  max-width: 450px;
+  background-color: var(--card-color);
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.process-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--card-shadow);
+}
+
+.step-badge {
+  color: #1d4ed8;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: inline-block;
+}
+
+.process-card h3 {
+  font-size: 1.3rem;
+  color: var(--main-text);
+  margin-bottom: 10px;
+}
+
+.process-card p {
+  font-size: 0.95rem;
+  color: var(--secondary-text);
+}
+
+.timeline {
+  position: relative;
+  width: 100%;
+}
+.timeline-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  background: #e2e8f0;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  position: relative;
+  width: 50%;
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-item.right {
+  left: 50%;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 30px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #1d4ed8;
+  border: 4px solid #ffffff;
+  box-shadow: var(--card-shadow);
+  z-index: 2;
+}
+
+.timeline-item.left .timeline-dot{
+  right: -8px;
+}
+
+.timeline-item.right .timeline-dot{
+  left: -8px;
 }

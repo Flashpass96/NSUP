@@ -66,25 +66,3 @@ const counterObserver = new IntersectionObserver((entries)=> {
 });
 
 counterObserver.observe(statsSection);
-
-const year = document.getElementById("year");
-const thisyear = new Date().getFullYear();
-year.setAttribute("datetime", thisyear);
-year.textContent = thisyear;
-
-const scrollTopBtn = document.getElementById("scrollTopBtn");
-
-window.addEventListener("scroll", () => {
-  if(window.scrollY > 500){
-    scrollTopBtn.classList.add("show");
-  }else{
-    scrollTopBtn.classList.remove("show");
-  }
-});
-
-scrollTopBtn.addEventListener("click", () => {
-  window.scrollTo({
-    top:0,
-    behavior: "smooth"
-  });
-});
