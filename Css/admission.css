@@ -218,6 +218,7 @@ max-width: 900px;
   position: relative;
   width: 100%;
 }
+
 .timeline-line {
   position: absolute;
   top: 0;
@@ -240,6 +241,12 @@ max-width: 900px;
   left: 50%;
   align-items: flex-start;
   text-align: left;
+}
+
+.timeline-item.left {
+  left: 0;
+  align-items: flex-end;
+  text-align: right;
 }
 
 .timeline-dot {
