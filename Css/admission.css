@@ -268,3 +268,25 @@ max-width: 900px;
 .timeline-item.right .timeline-dot{
   left: -8px;
 }
+
+    /* Required Documents */
+.Required-Documents{
+  padding: 80px 10%;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 10rem;
+}
+
+.left-side h2,
+.right-side h2{
+  margin-bottom: 20px;
+}
+
+.left-side h2,
+.right-side h2{
+  margin-bottom: 20px;
+}
