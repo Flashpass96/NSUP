@@ -122,7 +122,7 @@
         padding: 20px;
         gap: 15px;
         transition: .3s ease;
-  }   
+  }
 
     .navbar.active {
         right: 20px;
