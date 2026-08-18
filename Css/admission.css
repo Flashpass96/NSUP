@@ -122,7 +122,8 @@ max-width: 900px;
 }
 
 .admission-requirement,
-.application-process {
+.application-process,
+.tuition-fees {
   background: #ffffff;
   padding: 80px 10%;
 }
@@ -317,4 +318,226 @@ max-width: 900px;
   text-align: center;
   font-weight: 600;
   font-size: large;
+}
+
+         /* Required Documents */
+
+.tuition {
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.tuition-fees h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.fee-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.fee-card {
+  background: var(--card-color);
+  box-shadow: var(--card-shadow);
+  padding: 24px;
+  border-radius: 24px;
+  max-width: 400px;
+}
+
+.fee-header {
+  display: flex;
+  /* align-items: center; */
+  gap: 14px;
+  margin-bottom: 18px
+}
+
+.icon-badge {
+  width: 48px;
+  height: 48px;
+  background: #EFF6FF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+.icon-badge i {
+  color: #2563EB;
+  font-size: 1.5rem;
+}
+
+.fee-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2563EB;
+}
+
+.fee-subtitle {
+  font-family: 0.95rem;
+  color: var(--secondary-text);
+}
+
+.fee-divider {
+  border: none;
+  border-top: 1px solid #e3ecfe;
+  margin: 16px 0;
+}
+
+.fee-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.fee-label {
+  color: var(--main-text);
+  font-size: 15px;
+}
+
+.fee-amount {
+  color: var(--main-text);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.fee-total .fee-label{
+  font-weight: 700;
+  color: var(--main-text);
+  font-size: 16px;
+}
+
+.fee-total .fee-amount {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--primary-color);
+}
+
+.fee-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #EFF6FF;
+  border: 2px solid var(--primary-color);
+  border-radius: 12px;
+  color: var(--primary-color);
+  font-weight: 500;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.fee-btn:hover {
+  background: #e8edff;
+}
+
+.icon-badge2 {
+  width: 48px;
+  height: 48px;
+  background: #F0FDF4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+.icon-badge2 i {
+  color: #16A34A;
+  font-size: 1.5rem;
+}
+
+.fee-title2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #16A34A;
+}
+
+.fee-total .fee-amount2 {
+  font-weight: 700;
+  font-size: 18px;
+  color: #16A34A;
+}
+
+.fee-btn2 {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #F0FDF4;
+  border: 2px solid #10b981;
+  border-radius: 12px;
+  color: #16A34A;
+  font-weight: 500;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.fee-btn2:hover {
+  background: #e6f4ec;
+}
+
+.icon-badge3 {
+  width: 48px;
+  height: 48px;
+  background: #F5F3FF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+.icon-badge3 i {
+  color: #7C3AED;
+  font-size: 1.5rem;
+}
+
+.fee-title3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #7C3AED;
+}
+
+.fee-total .fee-amount3 {
+  font-weight: 700;
+  font-size: 18px;
+  color: #7C3AED;
+}
+
+.fee-btn3 {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #F5F3FF;
+  border: 2px solid #7C3AED;
+  border-radius: 12px;
+  color: #7C3AED;
+  font-weight: 500;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.fee-btn3:hover {
+  background: #ede9ff;
 }
