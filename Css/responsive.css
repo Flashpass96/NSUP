@@ -262,11 +262,13 @@
         font-size: 1.8rem;
     }
 
-    .cta-content h2 {
+    .cta-content h2,
+    .cta-content2 h1 {
         font-size: 2rem;
     }
 
-    .cta-buttons {
+    .cta-buttons,
+    .cta-buttons2 {
         flex-direction: column;
         width: 100%;
     }
