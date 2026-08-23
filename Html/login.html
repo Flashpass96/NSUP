@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="/Css/utilities.css">
     <link rel="stylesheet" href="/Css/animations.css">
     <link rel="stylesheet" href="/Css/responsive.css">
+    <link rel="stylesheet" href="/Css/login.css">
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
@@ -17,15 +18,52 @@
   </head>
 <body>
   <main>
-    <section class="left-side">
-      <!-- Left side content -->
-       <img src="/Images/Logo.png" alt="NexaTech University Logo" class="logo" />
-      <h2>
-        Welcome to <strong>NexaTech University</strong>, where innovation meets excellence. <br /> Join us in shaping the future of technology and education.
-      </h2>
-      <img src="/Images/Login.jpg" alt="Illustration" class="login-image" />
-      <p  class="description">Your academic journey starts here.</p>
-    </section>
-  </main>
+
+  <section class="left-side">
+
+    <img src="/Images/Logo.png" alt="NexaTech University Logo" class="logo"/>
+
+    <h2>
+      Welcome to <strong>NexaTech University</strong> <br> where innovation meets excellence. <br> Join us in shaping the future of technology and education.
+    </h2>
+
+    <img src="/Images/Login.png" alt="NexaTech University Illustration" class="login-image"/>
+
+    <p class="description">
+      Your academic journey starts here.
+    </p>
+
+  </section>
+
+  <section class="right-side">
+    <h1>Welcome Back</h1>
+
+    <h2>Student Portal</h2>
+
+    <form action="/login" method="POST">
+
+      <div class="input-group">
+        <!-- <label for="username">Student ID / Email</label> -->
+        <input type="text" placeholder="Enter your Student ID or Email" id="username" name="username" required>
+      </div>
+
+      <div class="input-group">
+        <!-- <label for="password">Password</label> -->
+        <input type="password" placeholder="Enter your password" id="password" name="password" required>
+      </div>
+
+      <div class="remember-forget">
+        <label>
+          <input type="checkbox" name="remember">
+          Remember me
+        </label>
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+</main>
 </body>
 </html>
