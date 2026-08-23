@@ -4,11 +4,12 @@
   padding: 0;
 }
 
-html,body{
+/* html,body{
   height: 100%;
-}
+} */
 
 main {
+  background: url("/Images/Login.png") no-repeat center center fixed;
   min-height: 100vh;
   width: 100%;
   display: flex;
@@ -51,7 +52,7 @@ strong {
 
 
 .right-side {
-  background-color: #ffffff;
+  background: transparent;
   box-shadow: var(--card-shadow);
   width: 700px;
   min-height: 740px;
@@ -59,6 +60,7 @@ strong {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  backdrop-filter: blur(15px);
 }
 
 .right-side h2 {
