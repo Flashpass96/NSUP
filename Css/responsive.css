@@ -127,6 +127,10 @@
         margin-right: 30px;
     }
 
+    .input-group i {
+        right: 20px;
+    }
+
 }
 
 /* Tablets (768px and below) */
@@ -309,6 +313,11 @@
 
     .input-group input {
         width: 90%;
+    }
+
+    .input-group i {
+        right: 7rem;
+        margin-left: 10px;
     }
 
     .remember-forget {

@@ -114,6 +114,20 @@ form {
   width: 70%;
 }
 
+.input-group i {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 52.3%;
+    right: 7rem;
+    margin-left: 10px;
+    color: var(--main-text);
+    font-size: 1.2em;
+    line-height: 57px;
+    cursor: pointer;
+}
+
 .remember-forget {
     margin-bottom: 20px;
     font-size: 0.9rem;
