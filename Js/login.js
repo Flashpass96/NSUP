@@ -1,6 +1,7 @@
 const password = document.getElementById("password");
 const togglePassword = document.getElementById("togglePassword");
 const username = document.getElementById("username");
+const successMessage = document.querySelector(".success-message");
 const loginForm = document.getElementById("loginForm");
 
 togglePassword.addEventListener("click", function () {
@@ -22,6 +23,9 @@ loginForm.addEventListener("submit", function (e) {
     alert("Please fill in both fields.");
     return;
   }
-    alert("Login successful!");
+   successMessage.classList.add("show");
+
+   setTimeout(function() {
     window.location = "dashboard.html";
+  }, 1500);
 });
