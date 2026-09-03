@@ -38,6 +38,7 @@
   </aside>
 
   <main class="dashboard">
+
     <header class="top-bar">
       <div class="welcome">
         <h1>Good morning, <span id="student-name">student!</span></h1>
@@ -45,11 +46,115 @@
 
       <div class="top-actions">
         <i class="fa-solid fa-bell"></i>
-        <div class="student-avatar">
-         <img src="/Images/Profile 2.jpg" alt="">
+
+        <div class="greeting-header" id="greetingHeader">
+         <img class="avatar" src="/Images/Profile 2.jpg" alt="avatar">
+
+         <div class="greeting-text">
+           <span class="greeting-name">Hello, John Doe</span>
+           <span class="greeting-role">B.Tech CSE - 3rd Year</span>
+         </div>
+         <i class="fa-solid fa-chevron-down"></i>
         </div>
+
       </div>
     </header>
+
+    <div class="message">
+      <h1>Welcome back!</h1>
+      <p>Here's what's happening with your academic journey.</p>
+    </div>
+
+    <div class="statistics-cards">
+      <!--card1-->
+      <div class="cards card1" id="cgpa-card">
+
+        <div class="cards-content">
+          <div class="icon">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+
+          <div class="cards-text">
+            <h2>CGPA</h2>
+            <p>3.8</p>
+            <small>This semester</small>
+          </div>
+        </div>
+      </div>
+
+      <!--card2-->
+      <div class="cards card2" id="courses-card">
+
+        <div class="cards-content">
+
+          <div class="icon">
+            <i class="fa-solid fa-book"></i>
+          </div>
+
+          <div class="cards-text">
+            <h2>Courses</h2>
+            <p>8</p>
+            <small>This semester</small>
+          </div>
+        </div>
+      </div>
+
+      <!--card3-->
+      <div class="cards card3" id="outstanding-card">
+
+        <div class="cards-content">
+          
+          <div class="icon">
+            <i class="fa-solid fa-coins"></i>
+          </div>
+
+          <div class="cards-text">
+            <h2>Outstanding Fees</h2>
+            <p>₦45,000</p>
+            <small>View fees</small>
+          </div>
+        </div>
+      </div>
+
+      <!--card4-->
+      <div class="cards card4" id="attendance-card">
+
+        <div class="cards-content">
+
+          <div class="icon">
+            <i class="fa-solid fa-calendar-check"></i>
+          </div>
+
+          <div class="cards-text">
+            <h2>Attendance</h2>
+            <p>92%</p>
+            <small>This semester</small>
+          </div>
+        </div>
+      </div>
+
+      <!--card5-->
+      <div class="cards card5" id="overall-rank-card">
+
+        <div class="cards-content">
+
+          <div class="icon">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+
+          <div class="cards-text">
+            <h2>Overall Rank</h2>
+            <p>12th</p>
+            <small>Out of 100</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
   </main>
+
+
+  <script src="/Js/dashboard.js"></script>
 </body>
 </html>
