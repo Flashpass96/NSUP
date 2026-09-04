@@ -308,3 +308,50 @@
 .card5 small {
   color: orange;
 }
+
+/* Academic Performance */
+
+.academic-performance {
+  margin: 50px;
+  padding: 25px;
+  background: var(--card-color);
+  box-shadow: var(--card-shadow);
+  border-radius: 12px;
+}
+
+.performance-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.performance-header h2 {
+  color: var(--main-text);
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.performance-header p {
+  color: var(--secondary-text);
+  font-size: 13px;
+}
+
+.performance-header select {
+  padding: 10px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--card-color);
+  color: var(--main-text);
+  cursor: pointer;
+}
+
+.performance-chart {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--border-color);
+  border-radius: 10px;
+  color: var(--secondary-text);
+}
