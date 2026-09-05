@@ -355,3 +355,80 @@
   border-radius: 10px;
   color: var(--secondary-text);
 }
+
+/* Classes */
+
+.classes {
+  padding: 50px;
+  margin: 50px;
+}
+
+.class-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.left-class h1,
+.right-class h1 {
+  margin-bottom: 20px;
+  color: var(--main-text);
+}
+
+.left-class,
+.right-class {
+  background: var(--card-color);
+  box-shadow: var(--card-shadow);
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+}
+
+.left-class h3,
+.right-class h3 {
+  font-size: 18px;
+  color: var(--main-text);
+}
+
+.left-class .class,
+.right-class .class {
+  margin-bottom: 20px;
+}
+
+.left-class .class-flex {
+  margin: 5px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  color: var(--secondary-text);
+  gap: 10px;
+}
+
+.left-class p:first-of-type {
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 10px;
+  color: var(--main-text);
+}
+
+.right-class p {
+  color: var(--secondary-text);
+  margin: 5px;
+}
+
+a {
+  text-decoration: none;
+  color: var(--success);
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* .right-class:last-child {
+  margin-bottom: 50px;
+} */
+
+.right-class a {
+  margin-top: 4.7rem;
+  display: block;
+}
