@@ -141,6 +141,14 @@
   color: var(--secondary-text);
 }
 
+.greeting-role {
+  display: none;
+}
+
+.greeting-header.active .greeting-role {
+  display: block;
+}
+
 .fa-chevron-down {
   margin-left: 8px;
   width: 14px;
@@ -148,6 +156,10 @@
   color: var(--secondary-text);
   transition: transform 0.2s ease;
   flex-shrink: 0;
+}
+
+.greeting-header.active .fa-chevron-down {
+  transform: rotate(180deg);
 }
 
 .message {

@@ -69,7 +69,7 @@ function drawChart () {
 
     ctx.fillStyle = "#2563eb";
     ctx.font = "12px Poppins";
-    ctx.textAlihn = "center"
+    ctx.textAlign = "center";
     ctx.fillText(semesters[index], point.x, height - 10);
 
     //CGPA value
@@ -93,4 +93,10 @@ semesterSelect.addEventListener("change", function () {
   }
 
   drawChart();
+});
+
+const greetingHeader = document.getElementById("greetingHeader");
+
+greetingHeader.addEventListener("click", function () {
+  greetingHeader.classList.toggle("active");
 });
