@@ -296,11 +296,11 @@
         font-size: 1.1rem;
     }
 
-    img.logo {
+    img .logo {
         width: 100px;;
     }
 
-    img.login-image {
+    img .login-image {
         max-width: 250px;
     }
 
