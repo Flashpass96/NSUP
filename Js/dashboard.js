@@ -100,3 +100,19 @@ const greetingHeader = document.getElementById("greetingHeader");
 greetingHeader.addEventListener("click", function () {
   greetingHeader.classList.toggle("active");
 });
+
+const notificationsBell = document.getElementById("notificationBell");
+const notificationsDropdown = document.getElementById("notificationDropdown");
+
+notificationsBell.addEventListener("click", function (e) {
+  e.stopPropagation();
+  notificationsDropdown.classList.add("active");
+});
+
+document.addEventListener("click", function () {
+  notificationsDropdown.classList.remove("active");
+});
+
+notificationsDropdown.addEventListener("click", function (e) {
+  e.stopPropagation();
+});
