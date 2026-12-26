@@ -1,3 +1,4 @@
 {
-  "livePreview.defaultPreviewPath": "/Html/index.html"
+  "livePreview.defaultPreviewPath": "/Html/index.html",
+  "liveServer.settings.port": 5501
 }
